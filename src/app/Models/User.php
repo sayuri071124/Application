@@ -8,7 +8,7 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Laravel\Sanctum\HasApiTokens;
 
-class User extends Authenticatable
+class User extends Authenticatable implements MustVerifyEmail
 {
     use HasApiTokens, HasFactory, Notifiable;
 
@@ -41,4 +41,24 @@ class User extends Authenticatable
     protected $casts = [
         'email_verified_at' => 'datetime',
     ];
+
+    public function profile()
+    {
+        return $this->hasOne(\App\Models\Profile::class);
+    }
+
+    public function address()
+    {
+        return $this->hasOne(\App\Models\Address::class);
+    }
+
+    public function items()
+    {
+        return $this->hasOne(\App\Models\Items::class);
+    }
+
+    public function purchases()
+    {
+        return $this->hasOne(\App\Models\Purchase::class, 'buyer_id');
+    }
 }

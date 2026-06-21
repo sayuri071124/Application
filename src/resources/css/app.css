@@ -1,0 +1,175 @@
+.register-container {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+}
+.form-group {
+    margin-bottom: 16px;
+}
+.form-control {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.from-control {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.from-control.is-invalidbtn {
+    border-color: #e53935;
+}
+.invalid-feedback {
+    color: #e53935;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+.primary-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 999px;
+    border: none;
+    background-color: #ff7ac4;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+bpdy {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f7e9ff 0%, #ffd6e7 100%);
+    font-family: "Hiragino Sans", "Yu Gothic", "Meiryo",  sans-serif;
+    color: #333;
+}
+.container {
+    width: 100%;
+    padding: 40px; 16px;
+    box-sizing: border-box;
+}
+.page-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 24px;
+    font-weight: bold;
+    color: #444;
+}
+.from-grop {
+    margin-bottom: 16px;
+}
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    box-sizing: border-box;
+    front-size: 14px;
+    background-color: #fff;
+    transition: border-color 0.2s ease;
+}
+.form-control:focus {
+    border-color: #d98bc3;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(217, 139, 195, 0.15);
+}
+.from-control.is-invalid {
+    border-color: #e53935;
+    background: #fffafa;
+}
+.invalid-feedback {
+    color: #e53935;
+    font-size: 13px;
+    margin-top: 4px;
+    line-height: 1.5;
+}
+.primary-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 24px;
+    background: linear-gradient(90deg, #c8b6ff 0%, #ff8fc7 100%);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.primary-btn:hover {
+    opacity: 0.9;
+}
+.primary-btn:active {
+    transform: scale(0.98);
+}
+.auth-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+.auth-link a {
+    color: #4a67d6;
+    text-decoration: none;
+}
+.auth-link a:hover {
+    text-decoration: underline;
+}
+/* 会員登録画面　*/
+.register-container {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 32px 24px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.register-form {
+    width: 100%;
+}
+/* プロフィール編集画面 */
+.profile-edit-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 32px 24px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.avatar-preview {
+    margin-bottom: 12px;
+    text-align: center;
+}
+.avatar-preview img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f0d6e6;
+    background: #fff;
+}
+input[type="file"] {
+    display: block;
+    width: 100%;
+    font-size: 14px;
+}
+textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+/* レスポンシブ　*/
+@media screen and (max-width: 768px) {
+    .register-container, .profile-edit-container {
+        margin: 20px auto;
+        padding: 24px 16px;
+    }
+    page-title {
+        font-size: 24px;
+    }
+    .primary-btn {
+        padding: 10px;
+        font-size: 15x;
+    }
+}
